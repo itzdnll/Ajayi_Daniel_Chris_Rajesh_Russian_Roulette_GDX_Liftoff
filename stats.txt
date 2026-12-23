@@ -1,0 +1,126 @@
+Daniel is the winner.
+Chris
+Shots fired:19
+Hits on opponent:9
+Self hits:1
+Daniel
+Shots fired:20
+Hits on opponent:11
+Self hits:2
+Daniel is the winner.
+Chris
+Shots fired:11
+Hits on opponent:4
+Self hits:3
+Daniel
+Shots fired:10
+Hits on opponent:6
+Self hits:0
+Chris is the winner.
+Chris
+Shots fired:16
+Hits on opponent:12
+Self hits:0
+Daniel
+Shots fired:15
+Hits on opponent:7
+Self hits:0
+Chris is the winner.
+Chris
+Shots fired:18
+Hits on opponent:9
+Self hits:2
+Daniel
+Shots fired:14
+Hits on opponent:6
+Self hits:2
+Daniel is the winner.
+Chris
+Shots fired:8
+Hits on opponent:4
+Self hits:1
+Daniel
+Shots fired:8
+Hits on opponent:5
+Self hits:0
+MIKE is the winner.
+MIKE
+Shots fired:12
+Hits on opponent:5
+Self hits:1
+CPU
+Shots fired:13
+Hits on opponent:4
+Self hits:4
+CPU is the winner.
+GAME
+Shots fired:13
+Hits on opponent:6
+Self hits:1
+CPU
+Shots fired:16
+Hits on opponent:6
+Self hits:4
+DAVE is the winner.
+DAVE
+Shots fired:6
+Hits on opponent:3
+Self hits:0
+CPU
+Shots fired:6
+Hits on opponent:2
+Self hits:3
+MATTTT is the winner.
+MATTTT
+Shots fired:7
+Hits on opponent:4
+Self hits:0
+CPU
+Shots fired:5
+Hits on opponent:1
+Self hits:2
+MATT is the winner.
+MATT
+Shots fired:9
+Hits on opponent:5
+Self hits:1
+CPU
+Shots fired:10
+Hits on opponent:3
+Self hits:2
+MST is the winner.
+DAVE
+Shots fired:12
+Hits on opponent:6
+Self hits:0
+MST
+Shots fired:12
+Hits on opponent:9
+Self hits:0
+GG is the winner.
+GG
+Shots fired:7
+Hits on opponent:4
+Self hits:0
+CPU
+Shots fired:7
+Hits on opponent:1
+Self hits:5
+GG is the winner.
+GG
+Shots fired:6
+Hits on opponent:5
+Self hits:0
+CPU
+Shots fired:8
+Hits on opponent:2
+Self hits:2
+DAVE is the winner.
+DAVE
+Shots fired:8
+Hits on opponent:6
+Self hits:0
+CPU
+Shots fired:8
+Hits on opponent:2
+Self hits:2
